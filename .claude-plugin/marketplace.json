@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-shipping-calculator-for-dsers",
+  "description": "Work out shipping for your dropshipping store with DSers: live supplier shipping quotes by country, one tracked method per region, landed cost, the delivery time to promise, and the shipping rates or free-shipping prices to set in your store, with Shopify shipping profiles set up once you agree.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-shipping-calculator-for-dsers",
+      "description": "Work out shipping for your dropshipping store with DSers: live supplier shipping quotes by country, one tracked method per region, landed cost, the delivery time to promise, and the shipping rates or free-shipping prices to set in your store, with Shopify shipping profiles set up once you agree.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-shipping-calculator-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-shipping-calculator-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "shipping-calculator",
+        "shipping-cost",
+        "shipping-rates",
+        "delivery-time",
+        "free-shipping",
+        "shipping-zones",
+        "shipping-profile",
+        "landed-cost",
+        "shipping-policy",
+        "delivery-estimate",
+        "aliexpress-shipping",
+        "shopify-shipping",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
